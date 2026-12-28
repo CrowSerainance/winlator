@@ -21,6 +21,14 @@
 
 Winlator is an Android application that lets you to run Windows (x86_64) applications with Wine and Box86/Box64.
 
+<!-- Heads-up notice: sets expectations for visitors before they install. -->
+> ⚠️ **Heads up: best suited to older, 2D and indie games**
+>
+> On devices with Mali graphics, such as the Samsung Galaxy Tab S11 (MediaTek Dimensity 9400+), expect the best results from older, 2D and indie games.
+> Big modern 3D games may run slowly, show graphics glitches or not start at all, and many online games with anti-cheat won't run.
+>
+> Results vary by game and device. This is based on a review of the code and public reports, not on hands-on testing.
+
 # Installation
 
 1. Download and install the APK (Winlator_11.3.apk) from [GitHub Releases](https://github.com/brunodev85/winlator/releases)
